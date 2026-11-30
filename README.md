@@ -94,11 +94,6 @@ status: Always Learning
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Am1nn&show_icons=true&bg_color=0d1117&title_color=C084FC&text_color=E6EDF3&icon_color=A855F7&border_color=30363d&hide_border=false" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Am1nn&layout=compact&bg_color=0d1117&title_color=C084FC&text_color=E6EDF3&border_color=30363d&hide_border=false" />
-
-<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Am1nn&background=0D1117&border=30363D&ring=A855F7&fire=C084FC&currStreakNum=C084FC&currStreakLabel=C084FC&sideNums=E6EDF3&sideLabels=C084FC&dates=8B949E" />
 
@@ -122,7 +117,6 @@ status: Always Learning
 
 <br/><br/>
 
-<code>Keep learning. Keep building. Stay curious.</code>
 
 </div>
 
