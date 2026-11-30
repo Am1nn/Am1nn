@@ -109,17 +109,7 @@ status: Always Learning
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
 
-## 05 / Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Am1nn&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&area_color=00ff9c&hide_border=true" />
-
-</div>
-
----
 
 <!-- SOCIAL LINKS -->
 
@@ -135,13 +125,11 @@ status: Always Learning
   <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C" />
 </a>
 
-<a href="https://www.instagram.com/bnnyvss">
-  <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00FF9C" />
-</a>
+
 
 <br/><br/>
 
-<code>Keep learning. Keep building. Stay curious.</code>
+
 
 </div>
 
